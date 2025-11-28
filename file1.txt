@@ -1,5 +1,5 @@
 for  new project
-
-new CR is created
-
+CR is createt
 updated for hotfix
+new CR is creatd
+add for CR02 - to verify stash command
